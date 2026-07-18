@@ -8,7 +8,7 @@ Instead of relying on an LLM to analyze raw CSV data directly, this project sepa
 
 ## Demo
 
-*(Add screenshots here after pushing)*
+<img width="1816" height="957" alt="streamlit" src="https://github.com/user-attachments/assets/ae1b81ef-1ad4-46fb-9566-e936a6db9c71" />
 
 - Dashboard Overview
 - Campaign Performance Charts
